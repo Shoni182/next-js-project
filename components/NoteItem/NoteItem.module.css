@@ -1,0 +1,9 @@
+.item {
+
+    height: auto;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    width: 300px;
+    background-color: rgb(69, 69, 69);
+    border-radius: 10px;
+}
