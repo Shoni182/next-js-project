@@ -1,4 +1,5 @@
 import { Note } from '@/lib/api';
+import Link from 'next/link';
 import css from './NoteItem.module.css';
 
 type Props = {
@@ -8,7 +9,7 @@ type Props = {
 const NoteItem = ({ item }: Props) => {
   return (
     <li className={css.item}>
-      <p>{item.title}</p>
+      <Link href={`/notes/${item.id}`}>{item.title}</Link>
     </li>
   );
 };
